@@ -38,12 +38,19 @@ Standard C Libraries
 
 📂 Project Structure
 Address-Book/
+
 │
+
 ├── main.c
+
 ├── contact.c
+
 ├── contact.h
+
 ├── file.c
+
 ├── file.h
+
 └── README.md
 
 ⚙️ How to Compile and Run
