@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410" role="img" aria-label="Terminal window running ./addressbook, which prints the Address Book menu with seven options and waits for a choice.">
+<title>Address Book menu in the terminal</title>
+<defs>
+<style>.f{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}</style>
+<style>.l{font-size:18px}</style>
+<clipPath id="cmd"><rect x="72" y="68" height="30" width="0"><animate attributeName="width" values="0;140.4;140.4;0;0" keyTimes="0;0.10;0.94;0.97;1" dur="16s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<rect x="20" y="10" width="960" height="390" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="20" y="10" width="960" height="40" rx="14" fill="#161b22"/>
+<rect x="20" y="36" width="960" height="14" fill="#161b22"/>
+<line x1="20" y1="50" x2="980" y2="50" stroke="#30363d"/>
+<circle cx="48" cy="30" r="6" fill="#2dd4bf"/><circle cx="72" cy="30" r="6" fill="#58a6ff"/><circle cx="96" cy="30" r="6" fill="#8b949e"/>
+<text class="m" x="500" y="35" font-size="13" fill="#8b949e" text-anchor="middle">anoop@addressbook: ~/Address-Book</text>
+<text class="m l" x="50" y="90" fill="#2dd4bf">$</text>
+<text class="m l" x="72" y="90" fill="#e6edf3" textLength="140.4" lengthAdjust="spacing" clip-path="url(#cmd)">./addressbook</text>
+<text class="m l" x="50" y="132" fill="#2dd4bf" opacity="0">Address Book Menu:<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.14;0.16;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text class="m l" y="164" opacity="0"><tspan x="50" fill="#58a6ff">1.</tspan><tspan x="86" fill="#e6edf3">Create contact</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.18;0.20;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text class="m l" y="192" opacity="0"><tspan x="50" fill="#58a6ff">2.</tspan><tspan x="86" fill="#e6edf3">Search contact</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.22;0.24;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text class="m l" y="220" opacity="0"><tspan x="50" fill="#58a6ff">3.</tspan><tspan x="86" fill="#e6edf3">Edit contact</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.26;0.28;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text class="m l" y="248" opacity="0"><tspan x="50" fill="#58a6ff">4.</tspan><tspan x="86" fill="#e6edf3">Delete contact</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.30;0.32;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text class="m l" y="276" opacity="0"><tspan x="50" fill="#58a6ff">5.</tspan><tspan x="86" fill="#e6edf3">List all contacts</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.34;0.36;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text class="m l" y="304" opacity="0"><tspan x="50" fill="#58a6ff">6.</tspan><tspan x="86" fill="#e6edf3">Save and Exit</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.38;0.40;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<text class="m l" y="332" opacity="0"><tspan x="50" fill="#58a6ff">7.</tspan><tspan x="86" fill="#e6edf3">Exit without saving</tspan><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.42;0.44;0.94;1" dur="16s" repeatCount="indefinite"/></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.50;0.52;0.94;1" dur="16s" repeatCount="indefinite"/>
+<text class="m l" x="50" y="386" fill="#2dd4bf">Enter your choice:</text>
+<rect x="262" y="369" width="11" height="22" fill="#2dd4bf"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</g>
+</svg>

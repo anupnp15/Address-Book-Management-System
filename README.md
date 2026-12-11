@@ -1,114 +1,118 @@
-Address Book Management System
-📌 Project Overview
-The Address Book Management System is a menu-driven application developed using C programming. It allows users to manage contact information efficiently through basic CRUD (Create, Read, Update, Delete) operations.
-The application supports adding, searching, editing, deleting, and displaying contacts. It also provides file handling functionality to save contact details permanently and retrieve them when the application starts again.
-✨ Features
+<img src="assets/banner/banner.svg" width="100%" alt="Address Book Management System, a menu-driven contact manager written in C. Animated banner cycling through three short lines about the project.">
 
-Create Contact: Add new contacts with name, mobile number, and email address.
-Search Contact: Search contacts using name, mobile number, or email ID.
-Edit Contact: Update existing contact information.
-Delete Contact: Delete selected contacts with confirmation.
-List Contacts: Display all stored contacts in a formatted table.
-Input Validation: Validate names, mobile numbers, and email addresses.
-Duplicate Prevention: Prevent duplicate mobile numbers and email addresses.
-Attempt Management: Allow up to three attempts for invalid inputs.
-File Handling: Save contacts to a file and load them when the application starts.
-Exit Options: Save and exit or exit without saving.
+<p align="center">
+  <a href="https://github.com/anoopnp/Address-Book">Source code</a>
+  &nbsp;&bull;&nbsp;
+  <a href="#compile-and-run">Compile and run</a>
+  &nbsp;&bull;&nbsp;
+  <a href="https://github.com/anoopnp">Author</a>
+</p>
 
-🛠️ Technologies Used
+<img src="assets/dividers/divider.svg" width="100%" alt="">
 
-Programming Language: C
-Concepts Used:
+## Overview
 
-Structures
-Pointers
-Functions
-Arrays
-Strings
-File Handling
-String Manipulation
-Input Validation
-Standard C Libraries
+The Address Book Management System is a menu-driven application written in C that manages contact information through create, read, update and delete operations. Contacts are stored in a file, so they persist between runs and are loaded again when the application starts.
 
+<img src="assets/terminal/menu-demo.svg" width="100%" alt="Terminal window running ./addressbook, which prints the Address Book menu with seven options and waits for a choice.">
 
+<details>
+<summary>View the simplified program flow of main.c</summary>
 
-📂 Project Structure
-Address-Book/
-│
-├── main.c
-├── contact.c
-├── contact.h
-├── file.c
-├── file.h
-└── README.md
+```c
+#include <stdio.h>
+#include "contact.h"
+#include "file.h"
 
-⚙️ How to Compile and Run
-1. Clone the Repository
-git clone <repository-url>
+int main(void)
+{
+    AddressBook book;
+    int choice;
 
-2. Navigate to the Project Directory
+    init_address_book(&book);
+    load_contacts(&book);            /* read saved contacts from the file */
+
+    while (1) {
+        printf("\nAddress Book Menu:\n");
+        printf("1. Create contact\n");
+        printf("2. Search contact\n");
+        printf("3. Edit contact\n");
+        printf("4. Delete contact\n");
+        printf("5. List all contacts\n");
+        printf("6. Save and Exit\n");
+        printf("7. Exit without saving\n");
+        printf("\nEnter your choice: ");
+
+        if (scanf("%d", &choice) != 1) {
+            while (getchar() != '\n') { }
+            continue;
+        }
+
+        switch (choice) {
+        case 1: create_contact(&book); break;
+        case 2: search_contact(&book); break;
+        case 3: edit_contact(&book);   break;
+        case 4: delete_contact(&book); break;
+        case 5: list_contacts(&book);  break;
+        case 6: save_contacts(&book);  return 0;
+        case 7: return 0;
+        default: printf("Invalid choice. Try again.\n");
+        }
+    }
+}
+```
+
+</details>
+
+<img src="assets/dividers/divider.svg" width="100%" alt="">
+
+## Features
+
+<img src="assets/features/features.svg" width="100%" alt="Ten features: create, search, edit and delete contacts, list contacts, input validation, duplicate prevention, attempt management, file handling and exit options.">
+
+<img src="assets/dividers/divider.svg" width="100%" alt="">
+
+## Technologies
+
+<img src="assets/tech/tech-stack.svg" width="100%" alt="Technologies used. Language and build: C, GCC, Standard C Libraries, Multi-file project. Core concepts: Structures, Pointers, Functions, Arrays. Data handling: Strings, String Manipulation, File Handling, Input Validation.">
+
+<img src="assets/dividers/divider.svg" width="100%" alt="">
+
+## Input validation
+
+<img src="assets/validation/validation.svg" width="100%" alt="Input validation rules. Name must not start with a digit. Mobile number must have exactly 10 digits starting with 6 to 9, with no duplicates. Email must start with a lowercase letter, have exactly one at sign, a domain of up to 5 lowercase letters, end with .com and have no duplicates.">
+
+<img src="assets/dividers/divider.svg" width="100%" alt="">
+
+## Project structure
+
+<img src="assets/structure/project-structure.svg" width="100%" alt="Project structure of Address-Book: main.c, contact.c, contact.h, file.c, file.h and README.md.">
+
+<img src="assets/dividers/divider.svg" width="100%" alt="">
+
+## File handling
+
+<img src="assets/flow/data-flow.svg" width="100%" alt="Program flow. Start, load contacts from file, menu loop for options 1 to 5, then either Save and Exit which writes all contacts to the file, or Exit without saving which discards changes from the session.">
+
+Existing contacts are loaded when the application starts. Contact details are written to the file only when the user selects **Save and Exit**. Changes made during the current session are discarded when the user selects **Exit without saving**.
+
+## Compile and run
+
+```bash
+git clone https://github.com/anoopnp/Address-Book.git
 cd Address-Book
-
-3. Compile the Program
 gcc main.c contact.c file.c -o addressbook
-
-4. Run the Application
 ./addressbook
+```
 
-📋 Application Menu
-Address Book Menu:
-1. Create contact
-2. Search contact
-3. Edit contact
-4. Delete contact
-5. List all contacts
-6. Save and Exit
-7. Exit without saving
+<img src="assets/dividers/divider.svg" width="100%" alt="">
 
-Enter your choice:
+## Learning outcomes
 
-🔍 Input Validation Rules
-Name Validation
+<img src="assets/outcomes/learning-outcomes.svg" width="100%" alt="Learning outcomes: CRUD operations in C, structures and pointers, strings and character arrays, input validation, file handling, multi-file C projects and menu-driven applications.">
 
-Name should not start with a digit.
+<img src="assets/dividers/divider.svg" width="100%" alt="">
 
-Mobile Number Validation
-
-Must contain exactly 10 digits.
-Must start with a digit between 6 and 9.
-Alphabets and special characters are not allowed.
-Duplicate mobile numbers are not allowed.
-
-Email Validation
-
-Must start with a lowercase alphabet.
-Uppercase letters are not allowed.
-Exactly one @ symbol is required.
-Must contain a domain name after @.
-Domain must contain a maximum of 5 lowercase letters.
-Email must end with .com.
-Duplicate email addresses are not allowed.
-
-💾 File Handling
-The application uses file handling to provide data persistence.
-
-Existing contacts are loaded when the application starts.
-Contact details are saved when the user selects Save and Exit.
-Changes made during the current session are not saved when the user selects Exit without saving.
-
-🎯 Learning Outcomes
-Through this project, I gained practical experience in:
-
-Implementing CRUD operations using C.
-Working with structures and pointers.
-Managing strings and character arrays.
-Implementing input validation techniques.
-Using file handling for permanent data storage.
-Organizing a C project using multiple source and header files.
-Developing menu-driven applications.
-
-👨‍💻 Author
-Anoop N P
-Roll Number: 26022_309
-Project: Address Book Management System
-
+<a href="https://github.com/anoopnp">
+  <img src="assets/footer/author.svg" width="100%" alt="Built by Anoop N P, Roll Number 26022_309. Address Book Management System.">
+</a>
