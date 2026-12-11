@@ -1,4 +1,16 @@
+<<<<<<< HEAD
 <img src="assets/banner/banner.svg" width="100%" alt="Address Book Management System, a menu-driven contact manager written in C. Animated banner cycling through three short lines about the project.">
+=======
+Address Book Management System
+
+📌 Project Overview
+
+The Address Book Management System is a menu-driven application developed using C programming. It allows users to manage contact information efficiently through basic CRUD (Create, Read, Update, Delete) operations.
+The application supports adding, searching, editing, deleting, and displaying contacts. It also provides file handling functionality to save contact details permanently and retrieve them when the application starts again.
+
+
+✨ Features
+>>>>>>> 56decf7f195bda00f57d534962cb858e93e7b45b
 
 <p align="center">
   <a href="https://github.com/anoopnp/Address-Book">Source code</a>
@@ -19,10 +31,29 @@ The Address Book Management System is a menu-driven application written in C tha
 <details>
 <summary>View the simplified program flow of main.c</summary>
 
+<<<<<<< HEAD
 ```c
 #include <stdio.h>
 #include "contact.h"
 #include "file.h"
+=======
+📂 Project Structure
+Address-Book/
+
+│
+
+├── main.c
+
+├── contact.c
+
+├── contact.h
+
+├── file.c
+
+├── file.h
+
+└── README.md
+>>>>>>> 56decf7f195bda00f57d534962cb858e93e7b45b
 
 int main(void)
 {
