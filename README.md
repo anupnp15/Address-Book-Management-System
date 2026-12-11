@@ -9,16 +9,7 @@ The Address Book Management System is a menu-driven application developed using 
 The application supports adding, searching, editing, deleting, and displaying contacts. It also provides file handling functionality to save contact details permanently and retrieve them when the application starts again.
 
 
-✨ Features
->>>>>>> 56decf7f195bda00f57d534962cb858e93e7b45b
 
-<p align="center">
-  <a href="https://github.com/anoopnp/Address-Book">Source code</a>
-  &nbsp;&bull;&nbsp;
-  <a href="#compile-and-run">Compile and run</a>
-  &nbsp;&bull;&nbsp;
-  <a href="https://github.com/anoopnp">Author</a>
-</p>
 
 <img src="assets/dividers/divider.svg" width="100%" alt="">
 
@@ -28,72 +19,7 @@ The Address Book Management System is a menu-driven application written in C tha
 
 <img src="assets/terminal/menu-demo.svg" width="100%" alt="Terminal window running ./addressbook, which prints the Address Book menu with seven options and waits for a choice.">
 
-<details>
-<summary>View the simplified program flow of main.c</summary>
 
-<<<<<<< HEAD
-```c
-#include <stdio.h>
-#include "contact.h"
-#include "file.h"
-=======
-📂 Project Structure
-Address-Book/
-
-│
-
-├── main.c
-
-├── contact.c
-
-├── contact.h
-
-├── file.c
-
-├── file.h
-
-└── README.md
->>>>>>> 56decf7f195bda00f57d534962cb858e93e7b45b
-
-int main(void)
-{
-    AddressBook book;
-    int choice;
-
-    init_address_book(&book);
-    load_contacts(&book);            /* read saved contacts from the file */
-
-    while (1) {
-        printf("\nAddress Book Menu:\n");
-        printf("1. Create contact\n");
-        printf("2. Search contact\n");
-        printf("3. Edit contact\n");
-        printf("4. Delete contact\n");
-        printf("5. List all contacts\n");
-        printf("6. Save and Exit\n");
-        printf("7. Exit without saving\n");
-        printf("\nEnter your choice: ");
-
-        if (scanf("%d", &choice) != 1) {
-            while (getchar() != '\n') { }
-            continue;
-        }
-
-        switch (choice) {
-        case 1: create_contact(&book); break;
-        case 2: search_contact(&book); break;
-        case 3: edit_contact(&book);   break;
-        case 4: delete_contact(&book); break;
-        case 5: list_contacts(&book);  break;
-        case 6: save_contacts(&book);  return 0;
-        case 7: return 0;
-        default: printf("Invalid choice. Try again.\n");
-        }
-    }
-}
-```
-
-</details>
 
 <img src="assets/dividers/divider.svg" width="100%" alt="">
 
