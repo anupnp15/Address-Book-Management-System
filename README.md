@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 <img src="assets/banner/banner.svg" width="100%" alt="Address Book Management System, a menu-driven contact manager written in C. Animated banner cycling through three short lines about the project.">
 =======
 Address Book Management System
