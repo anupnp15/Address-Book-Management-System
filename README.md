@@ -1,15 +1,6 @@
 
 <img src="assets/banner/banner.svg" width="100%" alt="Address Book Management System, a menu-driven contact manager written in C. Animated banner cycling through three short lines about the project.">
 
-
-📌 Project Overview
-
-The Address Book Management System is a menu-driven application developed using C programming. It allows users to manage contact information efficiently through basic CRUD (Create, Read, Update, Delete) operations.
-The application supports adding, searching, editing, deleting, and displaying contacts. It also provides file handling functionality to save contact details permanently and retrieve them when the application starts again.
-
-
-
-
 <img src="assets/dividers/divider.svg" width="100%" alt="">
 
 ## Overview
